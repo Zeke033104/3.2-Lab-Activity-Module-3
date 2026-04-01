@@ -1,0 +1,13 @@
+Implementing JWT (JSON Web Token) authentication was a critical 
+step in transitioning this project from a local script to a professional-grade service. 
+Unlike session-based authentication, JWT is stateless, making it the superior choice for decoupled
+ frontend or mobile applications because the server doesn't need to store session data, allowing for
+better scalability across different servers. Integrating Swagger/OpenAPI drastically improved the 
+development workflow by providing a live, interactive map of all endpoints, which eliminates guesswork and
+ serves as a "single source of truth" for API consumers. During testing, I learned that distinguishing 
+ between 401 Unauthorized (the user is not logged in) and 403 Forbidden (the user is logged in but lacks 
+ permission) is essential for precise security debugging. Furthermore, implementing logging within the 
+ StudentViewSet proved invaluable, as it provided a real-time "paper trail" of data flow in the terminal 
+ that standard HTTP error responses often miss. Overall, this lab highlighted how security and 
+ documentation are not just optional extras but are fundamental to the reliability and usability of a 
+ modern RESTful API.
